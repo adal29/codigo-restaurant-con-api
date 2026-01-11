@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant - El Sabor de América</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1> Menú del Restaurante "El Sabor de América"🌎</h1>
+    </header>
+
+    <nav id="category-bar">
+        <p>Cargando categorías...</p>
+    </nav>
+    
+    <div id="main-content">
+        <section id="menu-container">
+            <h2>Platos Destacados</h2>
+            <div id="dish-grid">
+                <p>Cargando menú...</p>
+            </div>
+        </section>
+
+        <aside id="cart-sidebar">
+            <h2>📜Orden a cancelar📜</h2>
+            <div id="cart-items">
+                <p>El carrito está vacío.</p>
+            </div>
+            <hr>
+            <div class="cart-summary">
+                <strong>Total:</strong> <span id="cart-total">$0.00</span>
+            </div>
+            <button id="checkout-button">Pagar</button>
+        </aside>
+    </div>
+
+    <div id="dish-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div class="modal-body">
+                <img id="modal-dish-image" src="" alt="Imagen del Plato">
+                <h3 id="modal-dish-name"></h3>
+                <h3><strong>Descripción/Instrucciones.</strong></h3>
+                <p id="modal-dish-description"></p>
+                <h3><strong>Ingredientes.</strong></h3>
+                <ul id="modal-dish-ingredients-list">
+                    </ul>
+                <div class="modal-actions">
+                    <span id="modal-dish-price" class="modal-dish-price"></span>
+                    <button id="modal-add-to-cart">Agregar al Carrito</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
